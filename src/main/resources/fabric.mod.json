@@ -27,5 +27,8 @@
     "fabricloader": ">=0.19.5",
     "fabric-api": "*",
     "minecraft": ">=26.3"
+  },
+  "suggests": {
+    "floodgate": ">=2.2.6"
   }
 }
