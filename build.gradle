@@ -13,6 +13,9 @@ base {
 repositories {
     mavenCentral()
     maven { url = "https://maven.nucleoid.xyz/" }
+
+    // For Floodgate api
+    maven { url = uri("https://repo.opencollab.dev/main/") }
 }
 
 dependencies {
@@ -26,6 +29,9 @@ dependencies {
     implementation include("eu.pb4:sgui:2.2.0+26.3")
     implementation include("xyz.nucleoid:server-translations-api:3.2.0+26.3")
     implementation include("eu.pb4:common-economy-api:2.0.0")
+
+    // Optional GeyserMC integration for bedrock player heads
+    compileOnly('org.geysermc.floodgate:api:2.2.5-SNAPSHOT')
 }
 
 processResources {
